@@ -1,0 +1,57 @@
+
+.content {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 40rpx;
+		min-height: 100vh;
+}
+.header {
+		margin-top: 60rpx;
+		margin-bottom: 60rpx;
+}
+.title {
+		font-size: 48rpx;
+		font-weight: bold;
+		color: #333;
+}
+.tools-list {
+		width: 100%;
+		max-width: 600rpx;
+}
+.tool-item {
+		display: flex;
+		align-items: center;
+		background-color: #f9f9f9;
+		border-radius: 20rpx;
+		padding: 30rpx;
+		margin-bottom: 20rpx;
+		box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+		cursor: pointer;
+		transition: all 0.3s ease;
+}
+.tool-item:hover {
+		transform: translateY(-5rpx);
+		box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.15);
+}
+.tool-icon {
+		font-size: 48rpx;
+		margin-right: 30rpx;
+}
+.tool-info {
+		flex: 1;
+}
+.tool-title {
+		font-size: 32rpx;
+		font-weight: bold;
+		color: #333;
+		margin-bottom: 5rpx;
+}
+.tool-desc {
+		font-size: 24rpx;
+		color: #666;
+}
+.tool-arrow {
+		font-size: 32rpx;
+		color: #999;
+}

@@ -1,0 +1,36 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/records/records",
+    "pages/tools/tools",
+    "pages/tools/ideal-weight",
+    "pages/tools/treehole"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "BMI计算器",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#4CAF50",
+    "backgroundColor": "#fff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/records/records",
+        "text": "📋 BMI记录"
+      },
+      {
+        "pagePath": "pages/index/index",
+        "text": "📊 BMI"
+      },
+      {
+        "pagePath": "pages/tools/tools",
+        "text": "🛠️ 工具"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

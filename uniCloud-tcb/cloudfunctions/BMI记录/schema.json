@@ -1,0 +1,28 @@
+{
+	"bsonType": "object",
+	"required": ["date", "bmi", "height", "weight", "category"],
+	"properties": {
+		"date": {
+			"bsonType": "string",
+			"label": "日期",
+			"description": "记录日期，格式为YYYY-MM-DD"
+		},
+		"bmi": {
+			"bsonType": "double",
+			"label": "BMI值"
+		},
+		"height": {
+			"bsonType": "string",
+			"label": "身高(cm)"
+		},
+		"weight": {
+			"bsonType": "string",
+			"label": "体重(kg)"
+		},
+		"category": {
+			"bsonType": "string",
+			"label": "体重分类",
+			"enum": ["偏瘦", "正常", "偏胖", "肥胖"]
+		}
+	}
+}

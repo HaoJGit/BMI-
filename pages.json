@@ -1,0 +1,62 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "BMI计算器"
+			}
+		},
+		{
+			"path": "pages/records/records",
+			"style": {
+				"navigationBarTitleText": "BMI记录"
+			}
+		},
+		{
+			"path": "pages/tools/tools",
+			"style": {
+				"navigationBarTitleText": "工具"
+			}
+		},
+		{
+			"path": "pages/tools/ideal-weight",
+			"style": {
+				"navigationBarTitleText": "理想体重计算器"
+			}
+		},
+		{
+			"path": "pages/tools/treehole",
+			"style": {
+				"navigationBarTitleText": "树洞倾诉"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "BMI计算器",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#666",
+		"selectedColor": "#4CAF50",
+		"backgroundColor": "#fff",
+		"borderStyle": "black",
+		"fontSize": "14px",
+		"list": [
+			{
+				"pagePath": "pages/records/records",
+				"text": "📋 BMI记录"
+			},
+			{
+				"pagePath": "pages/index/index",
+				"text": "📊 BMI"
+			},
+			{
+				"pagePath": "pages/tools/tools",
+				"text": "🛠️ 工具"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

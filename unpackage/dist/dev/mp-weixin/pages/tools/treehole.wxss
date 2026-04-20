@@ -1,0 +1,133 @@
+
+.content {
+		padding: 30rpx;
+		min-height: 100vh;
+		background-color: #f5f5f5;
+}
+.header {
+		text-align: center;
+		margin-bottom: 40rpx;
+}
+.title {
+		font-size: 36rpx;
+		font-weight: bold;
+		color: #333;
+}
+.treehole-container {
+		background-color: #fff;
+		border-radius: 20rpx;
+		padding: 30rpx;
+}
+.section-title {
+		font-size: 28rpx;
+		color: #666;
+		margin-bottom: 20rpx;
+		display: block;
+}
+.mood-selector {
+		margin-bottom: 40rpx;
+}
+.mood-list {
+		display: flex;
+		justify-content: space-between;
+		flex-wrap: wrap;
+}
+.mood-item {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 20rpx;
+		border-radius: 15rpx;
+		background-color: #f5f5f5;
+		width: 100rpx;
+		transition: all 0.3s ease;
+}
+.mood-item.active {
+		background-color: #E8F5E9;
+		transform: scale(1.1);
+}
+.mood-emoji {
+		font-size: 40rpx;
+		margin-bottom: 8rpx;
+}
+.mood-label {
+		font-size: 22rpx;
+		color: #666;
+}
+.input-section {
+		margin-bottom: 30rpx;
+		position: relative;
+}
+.content-input {
+		width: 100%;
+		height: 200rpx;
+		background-color: #f9f9f9;
+		border-radius: 15rpx;
+		padding: 20rpx;
+		font-size: 28rpx;
+		box-sizing: border-box;
+}
+.word-count {
+		position: absolute;
+		right: 20rpx;
+		bottom: 10rpx;
+		font-size: 22rpx;
+		color: #999;
+}
+.action-buttons {
+		display: flex;
+		gap: 20rpx;
+		margin-bottom: 40rpx;
+}
+.save-btn {
+		flex: 1;
+		background-color: #4CAF50;
+		color: #fff;
+		border-radius: 40rpx;
+		font-size: 28rpx;
+}
+.clear-btn {
+		width: 150rpx;
+		background-color: #f0f0f0;
+		color: #666;
+		border-radius: 40rpx;
+		font-size: 28rpx;
+}
+.history-section {
+		border-top: 1px solid #eee;
+		padding-top: 30rpx;
+}
+.history-item {
+		background-color: #f9f9f9;
+		border-radius: 15rpx;
+		padding: 25rpx;
+		margin-bottom: 20rpx;
+}
+.history-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-bottom: 15rpx;
+}
+.history-left {
+		display: flex;
+		align-items: center;
+		gap: 10rpx;
+}
+.delete-btn {
+		font-size: 24rpx;
+		color: #ff5252;
+		padding: 5rpx 15rpx;
+}
+.history-emoji {
+		font-size: 32rpx;
+}
+.history-date {
+		font-size: 22rpx;
+		color: #999;
+}
+.history-content {
+		font-size: 26rpx;
+		color: #333;
+		line-height: 1.6;
+}
